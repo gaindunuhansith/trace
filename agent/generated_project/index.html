@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ColorfulTodo</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header class="app-header">
+        <h1 class="app-title">ColorfulTodo</h1>
+        <button id="theme-toggle" aria-label="Toggle light/dark theme">
+            <span aria-hidden="true">🌓</span>
+        </button>
+    </header>
+
+    <main class="app-main">
+        <form id="task-form" class="task-form">
+            <input id="task-input" type="text" placeholder="What needs to be done?" required>
+            <input id="due-date" type="date">
+            <button type="submit">Add</button>
+        </form>
+
+        <ul id="task-list" class="task-list"></ul>
+
+        <nav id="filter-nav" class="filter-nav">
+            <button data-filter="all" class="filter-btn">All</button>
+            <button data-filter="active" class="filter-btn">Active</button>
+            <button data-filter="completed" class="filter-btn">Completed</button>
+        </nav>
+    </main>
+
+    <footer class="app-footer">
+        <p>© 2024 ColorfulTodo. All rights reserved.</p>
+    </footer>
+</body>
+</html>
